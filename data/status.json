@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-11-28T11:08:39+00:00",
+  "last_run": "2026-11-28T21:57:07+00:00",
   "sources": {
     "dpsa": {
       "name": "DPSA circular",
       "ok": true,
       "count": 1,
       "zero_runs": 0,
-      "last_success": "2026-11-28T11:08:39+00:00"
+      "last_success": "2026-11-28T21:57:07+00:00"
     },
     "mqa": {
       "name": "MQA",
@@ -21,14 +21,14 @@
       "ok": true,
       "count": 2,
       "zero_runs": 0,
-      "last_success": "2026-11-28T11:08:39+00:00"
+      "last_success": "2026-11-28T21:57:07+00:00"
     },
     "bosch": {
       "name": "Bosch",
       "ok": true,
       "count": 0,
-      "zero_runs": 29,
-      "last_success": "2026-11-28T11:08:39+00:00"
+      "zero_runs": 30,
+      "last_success": "2026-11-28T21:57:07+00:00"
     },
     "madibeng": {
       "name": "Madibeng Municipality",
