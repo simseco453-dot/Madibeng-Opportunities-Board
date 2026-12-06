@@ -418,5 +418,20 @@
     "verified": true,
     "date_added": "2026-11-26",
     "archived_on": "2026-12-04"
+  },
+  {
+    "id": "valterra-744000164309454",
+    "title": "HR Intern",
+    "organisation": "Valterra Platinum",
+    "type": "internship",
+    "min_qualification": "See advert",
+    "sector": "Mining",
+    "location": "Rustenburg",
+    "closing_date": null,
+    "apply_link": "https://jobs.smartrecruiters.com/ValterraPlatinum1/744000164309454",
+    "source": "Valterra Platinum careers (SmartRecruiters)",
+    "verified": true,
+    "date_added": "2026-12-01",
+    "archived_on": "2026-12-06"
   }
 ]
