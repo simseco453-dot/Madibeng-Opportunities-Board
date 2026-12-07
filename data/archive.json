@@ -433,5 +433,20 @@
     "verified": true,
     "date_added": "2026-12-01",
     "archived_on": "2026-12-06"
+  },
+  {
+    "id": "dpsa-vice-principal-single-campus-ga-rankuwa",
+    "title": "Vice Principal - Single Campus",
+    "organisation": "Department Of Health",
+    "type": "job",
+    "min_qualification": "Degree",
+    "sector": "Government",
+    "location": "Ga-Rankuwa",
+    "closing_date": "2026-12-11",
+    "apply_link": "https://www.gov.za/sites/default/files/PUBLIC%20SERVICE%20VACANCY%20CIRCULAR%20Provincial%20.pdf",
+    "source": "DPSA vacancy circular 43 of 27 November 2026",
+    "verified": true,
+    "date_added": "2026-11-27",
+    "archived_on": "2026-12-07"
   }
 ]
