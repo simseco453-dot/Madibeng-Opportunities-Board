@@ -1,42 +1,46 @@
 {
-  "last_run": "2026-12-10T17:30:00+00:00",
+  "last_run": "2026-12-11T18:52:34+00:00",
   "sources": {
     "dpsa": {
       "name": "DPSA circular",
       "ok": true,
       "count": 16,
       "zero_runs": 0,
-      "last_success": "2026-12-10T17:30:00+00:00"
+      "last_success": "2026-12-11T18:52:34+00:00"
     },
     "mqa": {
       "name": "MQA",
-      "ok": true,
+      "ok": false,
       "count": 2,
       "zero_runs": 0,
-      "last_success": "2026-12-10T17:30:00+00:00"
+      "last_success": "2026-12-10T17:30:00+00:00",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
     },
     "valterra": {
       "name": "Valterra Platinum",
       "ok": true,
       "count": 3,
       "zero_runs": 0,
-      "last_success": "2026-12-10T17:30:00+00:00"
+      "last_success": "2026-12-11T18:52:34+00:00"
     },
     "bosch": {
       "name": "Bosch",
       "ok": true,
       "count": 0,
-      "zero_runs": 47,
-      "last_success": "2026-12-10T17:30:00+00:00"
+      "zero_runs": 48,
+      "last_success": "2026-12-11T18:52:34+00:00"
     },
     "madibeng": {
       "name": "Madibeng Municipality",
-      "ok": true,
-      "new_pdfs": 0,
+      "ok": false,
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
       "waiting_for_review": 0
     }
   },
-  "errors": [],
+  "errors": [
+    "MQA: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "Madibeng Municipality: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  ],
   "warnings": [],
   "live_listings": 21
 }
